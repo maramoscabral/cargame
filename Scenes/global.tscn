@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://cv0t1n0e7k0ls"]
+
+[ext_resource type="Script" uid="uid://dxvsnf5ixmmux" path="res://Scenes/global.gd" id="1_koean"]
+[ext_resource type="AudioStream" uid="uid://d05385du5fc0j" path="res://audio/S31-City on Speed.ogg" id="2_o8ivi"]
+
+[node name="Global" type="Node" unique_id=774360555]
+script = ExtResource("1_koean")
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer" parent="." unique_id=637057339]
+stream = ExtResource("2_o8ivi")
+volume_db = -30.811
+autoplay = true
+parameters/looping = true

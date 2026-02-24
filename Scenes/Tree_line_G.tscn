@@ -1,0 +1,57 @@
+[gd_scene load_steps=3 format=3 uid="uid://bjq5asrqjgrn6"]
+
+[ext_resource type="Texture2D" uid="uid://d0so81ys3820n" path="res://graphics/objects/tree1.png" id="1_gvuxc"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_d7vf5"]
+size = Vector2(99, 20)
+
+[node name="StaticBody2D" type="StaticBody2D"]
+collision_layer = 16
+collision_mask = 2
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+position = Vector2(9, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+position = Vector2(27, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+position = Vector2(18, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D5" type="Sprite2D" parent="."]
+position = Vector2(45, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D6" type="Sprite2D" parent="."]
+position = Vector2(63, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D7" type="Sprite2D" parent="."]
+position = Vector2(36, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D8" type="Sprite2D" parent="."]
+position = Vector2(54, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D9" type="Sprite2D" parent="."]
+position = Vector2(80, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D11" type="Sprite2D" parent="."]
+position = Vector2(71, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="Sprite2D12" type="Sprite2D" parent="."]
+position = Vector2(89, 0)
+texture = ExtResource("1_gvuxc")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(44.5, 0)
+shape = SubResource("RectangleShape2D_d7vf5")
